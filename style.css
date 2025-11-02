@@ -1,0 +1,252 @@
+/* 1. IMPORT AESTHETIC GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+
+
+*{
+
+margin: 0%;
+
+padding: 0%;
+
+
+
+}
+
+body{
+
+height: 100%;
+
+width: 100%;
+
+/* New: Set Poppins as the primary font for text */
+
+font-family: 'Poppins', sans-serif;
+
+background-color: #F9FAFB;
+
+}
+
+
+
+/* 2. APPLY MONTSERRAT TO ALL HEADINGS */
+
+h1, h2, h3, h4 {
+
+font-family: 'Montserrat', sans-serif;
+
+/* Use a heavier weight for impact */
+
+font-weight: 700;
+
+}
+
+
+
+#page1{
+
+height: 100vh;
+
+width: 100%;
+
+background-color: #9ea9ba;
+
+
+
+}
+
+#page2{
+
+height: 100vh;
+
+width: 100%;
+
+background-color: #FFFFFF;
+
+
+}
+
+.card{
+
+height: 250px;
+
+width: 400px;
+
+background-color: #1F2937;
+
+margin-left: 40px;
+
+margin-top: 25px;
+
+border-radius: 30px;
+
+margin-right: 40px;
+
+color: yellow;
+
+}
+
+#page3{
+
+height: 100vh;
+
+width: 100%;
+
+background-color: #F3F4F6;
+
+/* Adding some padding for the text in page 3 to breathe */
+
+padding: 50px;
+
+box-sizing: border-box; /* Ensures padding is inside the element's height/width */
+
+}
+
+
+
+#page4{
+
+height: 100vh;
+
+width: 100%;
+
+background-color: #F3F4F6;
+
+}
+
+.features{
+
+height: 300px;
+
+width: 300px;
+
+margin-top: 50px;
+
+margin-left: 30px;
+
+background-color: #D1FAE5;
+
+border-radius: 25px;
+
+/* Adding some internal padding */
+
+padding: 15px;
+
+box-sizing: border-box;
+
+}
+
+#student {
+
+background-color: #FEF3C7;
+
+height: 80px;
+
+margin-top: 80px;
+
+}
+
+.review{
+
+height: 300px;
+
+width: 300px;
+
+margin-top: 50px;
+
+margin-left: 30px;
+
+background-color: #FFFFFF;
+
+border-radius: 90px ;
+
+margin: auto;
+
+/* Adding some internal padding */
+
+padding: 20px;
+
+box-sizing: border-box;
+
+/* Ensuring text alignment is left within the review */
+
+text-align: left;
+
+}
+
+nav{
+
+height: 15%;
+
+width: 100%;
+
+}
+
+nav {
+
+background-color: #0864e4; /* deep slate gray */
+
+color: rgb(219, 245, 101);
+
+}
+
+nav a {
+
+color: #FACC15; /* yellow accent for links */
+
+}
+
+
+
+nav p{
+
+color: rgb(156, 230, 109);
+
+margin: auto;
+
+}
+
+
+#circle{
+
+height: 300px;
+
+width: 300px;
+
+background-color: aqua;
+
+border-radius: 150px;
+
+margin-top: 100px;
+
+margin-left: 50px;
+
+}
+#page1 {
+  height: 100vh;
+  width: 100%;
+  background-image: url("https://www.studybuddy.co.in/_next/image?url=https%3A%2F%2Fd502jbuhuh9wk.cloudfront.net%2ForgData%2F64a10a88e4b0ee2b6492a629%2Fcover_2024-06-04T09%3A05%3A14.258Z.png&w=1920&q=75"); /* your image file */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll; /* <-- this makes it scroll normally */
+  position: relative;
+}
+
+/* Optional overlay for readability */
+#page1::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  width: 100%;
+  /* background-color: rgba(255, 255, 255, 0.85); lighter overlay */
+  z-index: 0;
+}
+
+#page1 > * {
+  position: relative;
+  z-index: 1;
+}
+

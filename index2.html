@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Portal</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    
+</head>
+<body class="page-container">
+    <nav class="nav-base">
+        <div id="navigation" style="display: flex; justify-content: center; align-items: center;">
+            <p><h2 class="nav-text">Study Portal</h2></p>
+            <p><h3 class="nav-text">My Group</h3></p>
+            <p><h3 class="nav-text">Meetings</h3></p>
+            <p><h3 class="nav-text">Resources</h3></p>
+            <p><h3 class="nav-text">Leaderboard</h3></p>
+            <p><h3 class="logout-btn-style">LogOut</h3></p> 
+        </div>
+    </nav>
+    <div id="page1" class="page-section">
+        <div id="main">
+            <h1 class="main-title" style="margin: 20px; margin-left: 50px;">Coordination Center </h1>
+            <h3 class="main-subtitle" style="margin-left: 50px;">Welcome back, Pratyush Gupta. Here is your current study status across all groups.</h3>
+            <div style="display: flex;">
+                <div class="card" style="margin-top: 80px; background-color: rgb(196, 213, 237);"><h2 class="card-h2" style="color: white; font-size:xx-large; text-align: center; margin-top: 80px;" >78% Complete</h2></div>
+                <div class="card" style="margin-top: 80px; background-color: rgb(59,130,246);"><h2 class="card-h2" style="margin-top: 20px; text-align: center;">Next Meeting</h2>
+                <h1 class="card-h1" style="margin-top: 30px;">Calculus I - Thu 4 PM</h1>
+                <h3 class="card-h3" style="margin-top: 25px;">Launch Video Call</h3>
+                </div>
+                <div class="card" style="margin-top: 80px; background-color: rgb(250,204,20);">
+                    <h2 class="card-h2" style="margin-top: 25px;">Active XP Rank </h2>
+                    <h1 class="card-h1" style="margin-top: 25px; margin-left: 20px;">Rank 1 of 103</h1>
+                    <p class="card-p" style="margin-top: 25px; margin-left: 20px;">Check Leaderboard</p>
+                </div>
+            </div>
+            <div id="pending">
+                <h1 class="main-title" style="padding-top: 80px; padding-left: 25px;">Upcoming Milestones</h1>
+                <div id="table" style="margin-top: 80px;">
+                    <table class="table-base">
+                        <thead>
+                            <tr>
+                                <th class="table-cell">S.R no</th>
+                                <th class="table-cell">DUE</th>
+                                <th class="table-cell">Overview</th>
+                                <th class="table-cell">Group</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="table-cell">1.</td>
+                                <td class="table-cell"><span style="color: Red;">Today</span></td>
+                                <td class="table-cell">Web Dev Project Peer Review </td>
+                                <td class="table-cell">Web Dev</td>
+                            </tr>
+
+                            <tr>
+                                <td class="table-cell">2.</td>
+                                <td class="table-cell"><span style="color: yellow;">Tomorrow</span></td>
+                                <td class="table-cell">Group-authored summary of Chapter 5 </td>
+                                <td class="table-cell">Calculus</td>
+                            </tr>
+
+                            <tr>
+                                <td class="table-cell">3.</td>
+                                <td class="table-cell"><span style="color: green;">Friday</span></td>
+                                <td class="table-cell">Newton's laws</td>
+                                <td class="table-cell">Physics</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="page2" class="page-section">
+        <div id="main2">
+            <h1 class="main2-title" style="font-size: xxx-large; color: white;">Schedule & Meeting Hub</h1>
+            <h2 class="main2-subtitle" style="color: white;">Quickly join your next session or review summaries from past meetings</h2>
+            
+            <div style="display: flex;">
+                <div class="box">
+                    <h4 class="box-h4" style="padding: 30px;">Current / Next Session</h4>
+                    <h1 class="box-h1">Web Dev - Today 4:00 PM</h1>
+                    <h2 class="box-h2" style="margin-top: 20px;">Topic: Final Project Scope Review (Compulsory)</h2>
+                    <div id="join"> Join Meeting Now</div>
+                </div>
+                <div class="box2">
+                    <h2 class="box2-h2" style="color: aliceblue;">Past Meeting History</h2>
+                    <div class="inside" style="background-color: aquamarine;">
+                        <p class="inside-p">Calculus I - Chapter 4</p>
+                        <p class="inside-p-details">Attended: 5/6 Members | Duration: 60 min | View</p>
+                    </div>
+                    <div class="inside" style="background-color: rgb(202, 255, 127);">
+                        <p class="inside-p">Physics - Vectors Review</p>
+                        <p class="inside-p-details">Attended: 6/6 Members | Duration: 45 min | View</p>
+                    </div>
+                    <!-- <div class="inside" style="background-color: rgb(196, 225, 155);">
+                        <p class="inside-p">Web Dev - CSS Grid</p>
+                        <p class="inside-p-details">Attended: 4/5 Members | Duration: 75 min | View</p>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="page3" class="page-section">
+        <div id="resource-main" class="main-content">
+            <h1 class="resource-title" style="padding-top: 40px; padding-left: 50px;">📚 Course Resources Hub</h1>
+            <h3 class="resource-subtitle" style="padding-left: 50px;">Find all your necessary links, documents, and recordings here.</h3>
+
+            <div class="search-filter-area" style="padding: 20px 50px; display: flex; justify-content: space-between;">
+                <input type="text" placeholder="Search for Syllabus, Link, or Recording..." class="search-bar">
+                <button class="filter-btn">Filter: All</button>
+            </div>
+
+            <div class="resource-list-container" style="padding: 10px 50px; display: flex; flex-wrap: wrap; gap: 20px;">
+                
+                <div class="resource-card">
+                    <span class="resource-icon">📜</span>
+                    <div class="resource-details">
+                        <h3>Web Dev - Course Syllabus</h3>
+                        <p>Core document. Includes grading breakdown and project timeline.</p>
+                    </div>
+                    <a href="#" class="access-btn">View PDF</a>
+                </div>
+
+                <div class="resource-card">
+                    <span class="resource-icon">🔗</span>
+                    <div class="resource-details">
+                        <h3>Calculus I - Practice Portal</h3>
+                        <p>External link for extra problem sets and discussions.</p>
+                    </div>
+                    <a href="#" class="access-btn blue-btn">Go to Link</a>
+                </div>
+                
+                 <div class="resource-card">
+                    <span class="resource-icon">🎬</span>
+                    <div class="resource-details">
+                        <h3>Physics - Newton's Laws Lecture</h3>
+                        <p>Recording of the 10/25 lecture session.</p>
+                    </div>
+                    <a href="#" class="access-btn blue-btn">Watch Video</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

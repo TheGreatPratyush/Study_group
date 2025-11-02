@@ -1,0 +1,394 @@
+/* --- Global Reset and Base Styles (Now scoped to classes/IDs) --- */
+.page-container {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Applied to everything by convention */
+    height: 100vh;
+    width: 100%;
+    /* New: Clean, Professional Sans-Serif Font */
+    font-family: 'Inter', sans-serif; 
+    /* New: Set Light Mode Base Colors */
+    background-color: #F8F9FA; /* Very light, clean background */
+    color: #343A40; /* Dark text */
+}
+
+/* --- Navigation Bar (Basic Spacing Adjustments) --- */
+.nav-base{
+    height: 10%;
+    width: 100%;
+    /* Basic Change: Reduced margin-top for a tighter, cleaner navbar */
+    margin-top: -10px; 
+}
+#navigation{
+    height: 100%;
+    width: 100%;
+    /* Basic Change: Reduced margin-top on the inner element */
+    margin-top: 10px; 
+    /* Aesthetic Change: Clean white background for the navbar */
+    background-color: #FFFFFF; 
+    border: 1px solid #DEE2E6; 
+    
+    /* Original Flexbox Properties retained */
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+#navigation p{
+    /* Basic Change: Reduced margin on nav items for a tighter look */
+    margin: 0 15px;
+}
+.nav-text {
+    color: #007BFF;
+    /* Basic Change: Added padding to nav text for clickable area */
+    padding: 10px;
+}
+
+/* FIX: LogOut button to fit inside the box */
+.logout-btn-style {
+    background-color: #DC3545 !important; /* Danger Red */
+    color: white;
+    /* Basic Change: Reduced padding drastically for text to fit */
+    padding: 8px 10px !important;
+    /* Basic Change: Adjusted width/height to fit text */
+    width: 70px !important; 
+    height: 36px !important; 
+    
+    border-radius: 6px; 
+    text-align: center;
+    line-height: 20px; 
+}
+
+
+/* --- Page 1 (Coordination Center) --- */
+#page1{
+    height: 100%;
+    width: 100%;
+    /* Aesthetic Change: Clean background color */
+    background-color: #E9ECEF; 
+}
+#main{
+    height: 100%;
+    width: 90%;
+    margin: 20px;
+    border-radius: 80px;
+    
+    /* Aesthetic Change: Solid white background */
+    background-color: #FFFFFF; 
+    
+    margin-left: 80px;
+    border: 1px solid #E9ECEF;
+    color: #343A40;
+    
+    position: relative; 
+    overflow: hidden; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Basic Change: Added padding to the top container for content spacing */
+.main-title {
+    padding-top: 20px; 
+    color: #007BFF; 
+}
+.main-subtitle {
+    /* Basic Change: Increased margin bottom for separation */
+    margin-bottom: 40px !important; 
+    color: #6C757D;
+}
+
+
+/* Dashboard Cards */
+/* Basic Change: Adjusted the container margin to slightly closer together */
+div[style*="display: flex;"]:first-of-type {
+    margin-top: 20px !important; 
+    margin-bottom: 20px;
+}
+.card{
+    margin: auto;
+    height: 200px;
+    width: 400px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Basic Change: Added padding for internal content */
+    padding: 20px; 
+}
+
+/* Overriding original card inline styles */
+.card-h2 {
+    font-size: 1.2rem !important; 
+    color: inherit !important;
+}
+.card-h1 {
+    font-size: 2rem !important; 
+    color: inherit !important;
+}
+.card-p {
+    color: inherit !important;
+    margin: 0; /* Removing default margin for tight spacing */
+}
+
+
+/* --- Table Styling (Basic Spacing Adjustments) --- */
+#pending h1 {
+    color: #343A40;
+}
+#table {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    /* Basic Change: Reduced margin-top to pull table closer to title */
+    margin-top: 40px !important; 
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.table-base{
+    width: 100%;
+    border-collapse: collapse;
+    border:1px solid #28A745;
+    color: #343A40;
+}
+.table-cell{
+  /* Basic Change: Reduced padding to make the cells less bulky */
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #28A745 ;
+  /* Basic Change: Reduced font size from x-large */
+  font-size: 1.1rem; 
+}
+thead .table-cell {
+    /* Ensure header cells look right */
+    font-weight: bold; 
+}
+
+/* Due Date Colors */
+td span[style*="Red"] { color: #DC3545 !important; font-weight: bold;}
+td span[style*="yellow"] { color: #FFC107 !important; font-weight: bold;}
+td span[style*="green"] { color: #28A745 !important; font-weight: bold;}
+
+
+/* --- Page 2 (Schedule & Meeting Hub) --- */
+#page2{
+    background-color: #F8F9FA; 
+}
+#main2{
+    height: 100%;
+    width: 90%;
+    margin: 20px;
+    border-radius: 80px;
+    
+    background-color: #007BFF; 
+    
+    margin-left: 80px;
+    border: 1px solid #0056B3;
+    padding-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Basic Change: Reduced Padding/Margin on the text in main2 header */
+.main2-title {
+    padding-top: 40px !important;
+    padding-left: 80px;
+    font-size: 2.5rem !important;
+    color: white;
+}
+.main2-subtitle {
+    padding-left: 80px;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: white;
+}
+
+/* Meeting Boxes (Layout Harmony Fixes) */
+.box{
+    /* Aesthetic Change: Clean White background */
+    background-color: #FFFFFF;
+    color: #343A40;
+    height: 300px;
+    width: 450px;
+    margin-top: 30px;
+    /* FIX: Significantly reduced margin-left to align the first box */
+    margin-left: 50px !important; 
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* Basic Change: Added padding to the box */
+    padding: 20px;
+}
+.box-h4 {
+    color: #6C757D;
+    /* Basic Change: Adjusted padding */
+    padding: 0 0 10px 0 !important;
+    margin: 0; 
+}
+.box-h1 {
+    color: #007BFF;
+    font-size: 1.6rem;
+    margin-top: 0; 
+}
+.box-h2 {
+    color: #007BFF;
+    font-size: 1.6rem;
+    margin-top: 20px; 
+}
+
+/* FIX: Join Meeting Now button to fit inside the box AND display text */
+#join {
+    background-color: #28A745 !important; 
+    color: white !important; 
+    border-radius: 8px !important; 
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    
+    /* Basic Change: Adjusted margin, padding, and size to fit the text */
+    margin-left: 80px !important;
+    padding-top: 10px !important; 
+    height: 40px !important; 
+    width: 250px !important; 
+    
+    line-height: 20px; 
+    font-size: 1.1rem; 
+}
+
+
+.box2{
+    /* Aesthetic Change: Light semi-transparent box on the solid blue background */
+    background-color: rgba(255, 255, 255, 0.2); 
+    color: white;
+    height: 300px;
+    width: 450px;
+    margin-top: 5px;
+    /* FIX: Reset margin-left to 0 to align it directly next to the first box */
+    margin-left: 50px !important; 
+    padding: 10px;
+    border-radius: 16px; /* Added rounded corners */
+}
+.box2-h2 {
+    color: white !important;
+    margin-left: 10px;
+}
+
+/* FIX: History Items Width (Structural fix using basic property) */
+.inside{
+    /* FIX: Reduced width from 120% to 100% to stop it from spilling out */
+    width: 100% !important; 
+    height:100px;
+    /* Aesthetic Change: Lighter background for history items */
+    background-color: rgba(255, 255, 255, 0.2) !important; 
+    color: white;
+    border-radius: 8px;
+    /* Basic Change: Small margin for separation */
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 0.9rem;
+}
+.inside-p {
+    color: white;
+    margin: 0; 
+}
+.inside-p-details {
+    color: #E9ECEF;
+    margin: 0; 
+}
+
+/* --- Page 3 (Resources Page) --- */
+
+#page3 {
+    min-height: 80vh;
+    width: 100%;
+    background-color: #E9ECEF; /* Same as Page 1 base color */
+    padding-bottom: 50px;
+}
+
+#resource-main {
+    /* FIX: Corrected the styles intended for the main container */
+    background-color: #FFFFFF;
+    border-radius: 80px;
+    /* Basic Change: Centering margin */
+    margin: 40px 80px; 
+    border: 1px solid #DEE2E6;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    color: #343A40;
+    width: 90%; /* Restore width property for consistency */
+}
+
+.resource-title {
+    color: #007BFF;
+    font-size: 2.5rem;
+}
+
+.resource-subtitle {
+    color: #6C757D;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* --- Search and Filter --- */
+.search-bar {
+    padding: 10px 15px;
+    width: 60%; 
+    border: 1px solid #CED4DA;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #343A40;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: #F8F9FA;
+    border: 1px solid #007BFF;
+    color: #007BFF;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* --- Resource Cards --- */
+.resource-card {
+    background-color: #F8F9FA;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #DEE2E6;
+    width: 30%; /* Basic fixed width for a 3-column layout */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    /* Retaining flex for internal layout (icon, text, button) */
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.resource-icon {
+    font-size: 2rem;
+    margin-right: 15px;
+}
+
+.resource-details {
+    /* Basic flex property */
+    margin-right: 15px;
+}
+
+.resource-details h3 {
+    font-size: 1.1rem;
+    color: #343A40;
+    margin-bottom: 4px;
+}
+
+.resource-details p {
+    font-size: 0.8rem;
+    color: #6C757D;
+    margin: 0; /* Removing default margin for tight spacing */
+}
+
+.access-btn {
+    padding: 8px 15px;
+    background-color: #28A745; /* Green for documents */
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.blue-btn {
+    background-color: #007BFF; /* Blue for links/videos */
+}
